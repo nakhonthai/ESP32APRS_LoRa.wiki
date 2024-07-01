@@ -16,9 +16,9 @@
 * Maximum output power:20dBm(100mW)
 * Low RX current：10.3mA
 ## How to buy LoRa1278-C1 150Mhz
-* [AliExpress](https://www.aliexpress.us/item/3256802857149862.html?spm=a2g0o.order_list.order_list_main.17.7b3d52cewQUB8E&gatewayAdapt=glo2usa4itemAdapt)
+* [NiceRF LoRa1278-C1 on AliExpress](https://www.aliexpress.us/item/3256802857149862.html?spm=a2g0o.order_list.order_list_main.17.7b3d52cewQUB8E&gatewayAdapt=glo2usa4itemAdapt)
 
-![APRS_LoRa_VHF_DIY.](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_VHF_DIY.jpg)
+![APRS_LoRa_VHF_DIY.](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_DIY_Diagram.png)
 
 ***
 # Assemble the circuit according to the picture.
