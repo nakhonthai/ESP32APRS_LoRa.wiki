@@ -23,7 +23,8 @@
 `Temperature: Sensor Channel: SENSOR#1`
 `Humidity: Sensor Channel: SENSOR#2`
 `Barometric: Sensor Channel: SENSOR#3`
-![Wx_config](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/d67bab28-9f94-45a1-9569-7b1bfbd45e44)
+![wx_config](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/b72fcfbc-ba21-401d-90bb-3fe8dbd857f9)
+
 
 # Step 4: Monitor and check data
 ![dprs_com](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/f9eb7f86-8b6e-4bae-9476-a8ad8fd3374f)
