@@ -21,7 +21,7 @@
 ![image](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/96173527-15b6-4493-abc8-f737d3bf5301)
 
 ***
-# >Step 1
+# Step 1
 * Download Flash tool software [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
 * Download Firmware ESP32 for TTGO-LoRa32-V1 and TTGO T-Beam-V1.2 or D.I.Y from ESP32-DevKit (ESP32_V02.zip) at [https://github.com/nakhonthai/ESP32APRS_LoRa/releases](https://github.com/nakhonthai/ESP32APRS_LoRa/releases)
 * Extract the file EXP32_V02.zip to drive,You can see file partitions.bin,bootloader.bin,boot_app0.bin,firmware.bin(TTGO_LoRa32V1.bin or TTGO_T_Beam_V1_2.bin)
@@ -30,7 +30,7 @@
 * Plug the USB cable of board into the computer. (install serial driver)
 * Open flash tool software (flash_download_tool_xxx.exe) show new small window and select ChipType: ESP32 ,WorkMode: Develop next click **[OK]**.
 
-![ESP32_Flash_all](doc/ESP32_Flash_all.png)
+![ESP32_Flash_all](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/ESP32_Flash_all.png)
 
 Configure the following values.
 `bootloader.bin  0x1000`
@@ -44,8 +44,11 @@ Configure the following values.
 # Step 3
 * First install on reboot to automatic factory reset, You can factory reset yourself by pressing and holding the **[BOOT]** button while the logo is displayed.
 * Set up Wi-Fi. Using a mobile phone AP mode or router access point.` WiFi SSID: APRSTH` `Password: aprsthnetwork`
-* Board auto connect to mobile phone mode or router AP, You can see IP at OLED by click **[BOOT]** to next screen SYSTEM page.
+* Board auto connect to mobile phone mode or router AP, You can see IP at OLED by click **[BOOT]** to next screen WiFi Info page.
+![OLED_WiFi](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/08295a06-e639-46f9-a75c-7365aede2ffb)
 * Open browser in the mobile phone or computer, put address at your IP of board and `Username: admin` `Password: admin`
 * You can log in now. You set it up according to how you use it.
+![Web_Service](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/d84f3dee-18ca-42d4-b6c1-9ea31c02179d)
+
 
 _Hint: You can update new firmware next time by use firmware.bin(TTGO_LoRa32V1.bin or TTGO_T_Beam_V1_2.bin) put to webservice at [About] tab in group box [Firmware Update]_
