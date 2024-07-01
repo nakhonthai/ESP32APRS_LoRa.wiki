@@ -1,7 +1,7 @@
-# ESP32-DevKit + NiceRF LoRa1278-C1 + GNSS Ai_Thinker BG02-T
+# ESP32-DevKit + NiceRF LoRa1278-C1 + GNSS Ai-Thinker BP-02
 ## ESP32 Series of SoCs Embedded, Dual-core 32-bit Microprocessor
 * Wireless features: Wi-Fi 802.11 b/g/n, Bluetooth v4.2 and Bluetooth LE Specifications
-* Programming Platforms: Arduino-ide, Micropython
+* Programming Platforms: Arduino-ide
 * Clock Frequency: Main Frequency up to 240MHz
 
 ## Onboard Functions
