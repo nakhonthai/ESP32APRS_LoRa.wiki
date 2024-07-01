@@ -21,12 +21,12 @@
 ![image](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/96173527-15b6-4493-abc8-f737d3bf5301)
 
 ***
-# Step 1
+# Step 1 Download tool&firmware
 * Download Flash tool software [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
 * Download Firmware ESP32 for TTGO-LoRa32-V1 and TTGO T-Beam-V1.2 or D.I.Y from ESP32-DevKit (ESP32_V02.zip) at [https://github.com/nakhonthai/ESP32APRS_LoRa/releases](https://github.com/nakhonthai/ESP32APRS_LoRa/releases)
 * Extract the file EXP32_V02.zip to drive,You can see file partitions.bin,bootloader.bin,boot_app0.bin,firmware.bin(TTGO_LoRa32V1.bin or TTGO_T_Beam_V1_2.bin)
 ![file_zip](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/c187448c-bfc8-4fb9-a3e3-12c0c92ba9a1)
-# Step 2
+# Step 2 Flash download
 * Plug the USB cable of board into the computer. (install serial driver)
 * Open flash tool software (flash_download_tool_xxx.exe) show new small window and select ChipType: ESP32 ,WorkMode: Develop next click **[OK]**.
 
@@ -41,7 +41,7 @@ Configure the following values.
 * COM: Select the COMPORT you are using.(Test find port by UnPlug and Plug USB to show new comport)
 * Click **[START]** button, wait for status bar to finish.
 * Push **[RESET]** button on board to reboot.
-# Step 3
+# Step 3 Access the web service
 * First install on reboot to automatic factory reset, You can factory reset yourself by pressing and holding the **[BOOT]** button while the logo is displayed.
 * Set up Wi-Fi. Using a mobile phone AP mode or router access point.` WiFi SSID: APRSTH` `Password: aprsthnetwork`
 * Board auto connect to mobile phone mode or router AP, You can see IP at OLED by click **[BOOT]** to next screen WiFi Info page.
