@@ -18,11 +18,11 @@
 ## How to buy LoRa1278-C1 150Mhz
 * [NiceRF LoRa1278-C1 on AliExpress](https://www.aliexpress.us/item/3256802857149862.html?spm=a2g0o.order_list.order_list_main.17.7b3d52cewQUB8E&gatewayAdapt=glo2usa4itemAdapt)
 
-![APRS_LoRa_VHF_DIY.](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_DIY_Diagram.png)
+![APRS_LoRa_VHF_DIY.](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_VHF_DIY.jpg)
 
 ***
 # Assemble the circuit according to the picture.
-![APRS_LoRa_VHF_Diagram](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_VHF_Diagram.png)
+![APRS_LoRa_VHF_Diagram](https://github.com/nakhonthai/ESP32APRS_LoRa/blob/main/doc/APRS_LoRa_DIY_Diagram.png)
 
 # Step 1: Download tool&firmware
 * Download Flash tool software [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools)
