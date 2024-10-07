@@ -52,7 +52,7 @@ Configure the following values.
 # Step 3: Access the web service
 * First install on reboot to automatic factory reset, You can factory reset yourself by pressing and holding the **[BOOT]** button while the logo is displayed.
 * Set up Wi-Fi. Using a mobile phone AP mode or router access point.` WiFi SSID: APRSTH` `Password: aprsthnetwork`
-* Board auto connect to mobile phone mode or router AP, You can see IP at OLED by click **[BOOT]** to next screen WiFi Info page.
+* Board auto connect to mobile phone mode or router AP, You can see IP at display by click **[BOOT]** to next screen WiFi Info page.
 ![WiFi_Info](https://github.com/nakhonthai/ESP32APRS_LoRa/assets/16043758/c7621363-cf86-4aa8-8d8e-ea442ce1afa2)
 
 * Open browser in the mobile phone or computer, put address at your IP of board and `Username: admin` `Password: admin`
